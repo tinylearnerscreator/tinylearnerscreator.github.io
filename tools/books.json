@@ -42,6 +42,24 @@
  ],
  "books": [
   {
+   "slug": "trucks-coloring",
+   "title": "My First Trucks Coloring Book",
+   "kind": "coloring",
+   "themes": [
+    "vehicles"
+   ],
+   "ages": "2 to 5",
+   "detail": "36 big truck pictures with Pip the dump truck",
+   "cover": "trucks-coloring",
+   "new": true,
+   "formats": {
+    "print": {
+     "url": "https://www.etsy.com/listing/4627732654",
+     "price": "$6.99"
+    }
+   }
+  },
+  {
    "slug": "dino-maze",
    "title": "My First Dinosaur Maze Book",
    "kind": "mazes",
@@ -63,7 +81,9 @@
    "slug": "agent-chuck-2",
    "title": "Agent Chuck: Not Today",
    "kind": "comics",
-   "themes": ["comics"],
+   "themes": [
+    "comics"
+   ],
    "ages": "7 and up",
    "detail": "Book Two. 88 full color comic pages plus 8 activity pages",
    "cover": "agent-chuck-2",
