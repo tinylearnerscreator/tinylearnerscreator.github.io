@@ -42,6 +42,24 @@
  ],
  "books": [
   {
+   "slug": "dino-search-find",
+   "title": "My First Dinosaur Search and Find Book",
+   "kind": "search",
+   "themes": [
+    "dinosaurs"
+   ],
+   "ages": "3 to 5",
+   "detail": "36 puzzles to find, match and color with Ellie",
+   "cover": "dino-search-find",
+   "new": true,
+   "formats": {
+    "print": {
+     "url": "https://www.etsy.com/listing/4628644482",
+     "price": "$6.99"
+    }
+   }
+  },
+  {
    "slug": "ocean-mazes",
    "title": "My First Ocean Maze Book",
    "kind": "mazes",
