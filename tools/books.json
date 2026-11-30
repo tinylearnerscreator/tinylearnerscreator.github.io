@@ -42,6 +42,25 @@
  ],
  "books": [
   {
+   "slug": "ocean-word-search",
+   "title": "My First Ocean Word Search",
+   "kind": "wordsearch",
+   "themes": [
+    "ocean",
+    "animals"
+   ],
+   "ages": "4 to 6",
+   "detail": "84 picture puzzles with Tavi the octopus",
+   "cover": "ocean-word-search",
+   "new": true,
+   "formats": {
+    "print": {
+     "url": "https://www.etsy.com/listing/4628585695",
+     "price": "$6.99"
+    }
+   }
+  },
+  {
    "slug": "trucks-coloring",
    "title": "My First Trucks Coloring Book",
    "kind": "coloring",
