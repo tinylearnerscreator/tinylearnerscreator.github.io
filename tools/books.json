@@ -127,6 +127,10 @@
    "cover": "dino-maze",
    "new": true,
    "formats": {
+    "paperback": {
+     "url": "https://www.amazon.com/dp/B0HT7TCKTQ",
+     "price": "$9.99"
+    },
     "print": {
      "url": "https://www.etsy.com/listing/4625852282",
      "price": "$6.99"
@@ -145,6 +149,10 @@
    "cover": "agent-chuck-2",
    "new": true,
    "formats": {
+    "paperback": {
+     "url": "https://www.amazon.com/dp/B0HT7VPNVR",
+     "price": "$15.99"
+    },
     "kindle": {
      "url": "https://www.amazon.com/dp/B0HSRCLW4Z",
      "price": "$6.99"
