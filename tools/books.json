@@ -42,6 +42,25 @@
  ],
  "books": [
   {
+   "slug": "ocean-mazes",
+   "title": "My First Ocean Maze Book",
+   "kind": "mazes",
+   "themes": [
+    "ocean",
+    "animals"
+   ],
+   "ages": "3 to 5",
+   "detail": "80 mazes and 8 coloring pages with Tavi the octopus",
+   "cover": "ocean-mazes",
+   "new": true,
+   "formats": {
+    "print": {
+     "url": "https://www.etsy.com/listing/4628621907",
+     "price": "$6.99"
+    }
+   }
+  },
+  {
    "slug": "ocean-word-search",
    "title": "My First Ocean Word Search",
    "kind": "wordsearch",
